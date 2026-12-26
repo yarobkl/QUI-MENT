@@ -1,6 +1,9 @@
 name: Native iPhone demo
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/native-demo.yml']
 permissions:
   contents: read
 jobs:
@@ -9,11 +12,15 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Verify and extract source 0.1.2
+      - name: Verify and extract source 0.1.3
         run: |
           echo '5bcca9416078b98d9a5281a672eb1e5a16ac88549685c7beef8874ff2b47a13e  quiment-source-0.1.2.zip' | shasum -a 256 -c
+          echo 'da305e88920ba1670b8385cb8e56eccbf96c4978e7c3a6616e8b8037b044ae79  overlays/0.1.3/Design.swift' | shasum -a 256 -c
+          echo 'ce46886f2e258010111a0d51ea61d96b19f9954017eeb49a8c835cd78761f07f  overlays/0.1.3/project.pbxproj' | shasum -a 256 -c
           mkdir -p app
           unzip -q quiment-source-0.1.2.zip -d app
+          cp overlays/0.1.3/Design.swift app/QuimentApp/Design.swift
+          cp overlays/0.1.3/project.pbxproj app/QuimentApp.xcodeproj/project.pbxproj
       - name: Test Swift core
         working-directory: app
         run: swift test
