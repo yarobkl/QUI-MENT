@@ -1,0 +1,52 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		D260F900A0789296564D25AB = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuimentApp.swift; sourceTree = "<group>"; };
+		2DA677BC03473B7C112C1604 = { isa = PBXBuildFile; fileRef = D260F900A0789296564D25AB; };
+		6553DACD5E4F2FC43076F564 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartyController.swift; sourceTree = "<group>"; };
+		B5A82EA56412F74183EC5E70 = { isa = PBXBuildFile; fileRef = 6553DACD5E4F2FC43076F564; };
+		19091FCD1EC6D43C80780348 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyTransport.swift; sourceTree = "<group>"; };
+		644FC81DE4A28270EC403B0D = { isa = PBXBuildFile; fileRef = 19091FCD1EC6D43C80780348; };
+		6DE036FABFFB0F7BB44B2FFF = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		0E82DBB9AA15037B7895F1C6 = { isa = PBXBuildFile; fileRef = 6DE036FABFFB0F7BB44B2FFF; };
+		F7F578CECF57BA7E1D57E2E3 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStage.swift; sourceTree = "<group>"; };
+		A696A36CDFFE6289C2976D48 = { isa = PBXBuildFile; fileRef = F7F578CECF57BA7E1D57E2E3; };
+		6C36FFE920F24CEDB7CFDBFC = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		222F0DBFFE5EB23DCD3FD16F = { isa = PBXBuildFile; fileRef = 6C36FFE920F24CEDB7CFDBFC; };
+		68E77A9D7BC78A97D4F4E27B = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		94A0426E8D3203DA5468CCF0 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/QuimentCore/Game.swift"; sourceTree = SOURCE_ROOT; };
+		1C25D3719CB905525B1D275B = { isa = PBXBuildFile; fileRef = 94A0426E8D3203DA5468CCF0; };
+		38A007151ABE87CC01A5B6E9 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = QuimentApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A2A88DEEFF3D1D23E496597 = { isa = PBXGroup; children = (D260F900A0789296564D25AB,6553DACD5E4F2FC43076F564,19091FCD1EC6D43C80780348,6DE036FABFFB0F7BB44B2FFF,F7F578CECF57BA7E1D57E2E3,6C36FFE920F24CEDB7CFDBFC,68E77A9D7BC78A97D4F4E27B,); path = QuimentApp; sourceTree = "<group>"; };
+		FBDC4F23F93125BBEEAE800C = { isa = PBXGroup; children = (38A007151ABE87CC01A5B6E9,9D3AD977850B7EAC0E4F6585,); name = Products; sourceTree = "<group>"; };
+		B28B7AF69320201D1CF206EB = { isa = PBXGroup; children = (3A2A88DEEFF3D1D23E496597,94A0426E8D3203DA5468CCF0,C6BE165566F099AC1055F551,FBDC4F23F93125BBEEAE800C,); sourceTree = "<group>"; };
+		BCE16DD0260827ECF338C787 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (2DA677BC03473B7C112C1604,B5A82EA56412F74183EC5E70,644FC81DE4A28270EC403B0D,0E82DBB9AA15037B7895F1C6,A696A36CDFFE6289C2976D48,1C25D3719CB905525B1D275B,); runOnlyForDeploymentPostprocessing = 0; };
+		0189424A5A60FED329FA868E = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (222F0DBFFE5EB23DCD3FD16F,); runOnlyForDeploymentPostprocessing = 0; };
+		7561BFB015D8F536760CB671 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		D08DD63EED508AD30D0CB0B4 = { isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; }; name = Debug; };
+		811CB99F7A296F7846C18A7F = { isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; }; name = Release; };
+		B71CECF99D32F8E811761269 = { isa = XCConfigurationList; buildConfigurations = (D08DD63EED508AD30D0CB0B4,811CB99F7A296F7846C18A7F,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		7082CC0B6FC1282FCEABD07A = { isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 4; MARKETING_VERSION = 0.1.3; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = QuimentApp/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.yaro.quiment.prototype; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = 1; SUPPORTS_MACCATALYST = NO; SWIFT_STRICT_CONCURRENCY = minimal; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; }; name = Debug; };
+		639A7CA24D39909E713B47F7 = { isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 4; MARKETING_VERSION = 0.1.3; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = QuimentApp/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.yaro.quiment.prototype; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = 1; SUPPORTS_MACCATALYST = NO; SWIFT_STRICT_CONCURRENCY = minimal; SWIFT_COMPILATION_MODE = wholemodule; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; }; name = Release; };
+		DBC1F132A3B6D94B1DF33607 = { isa = XCConfigurationList; buildConfigurations = (7082CC0B6FC1282FCEABD07A,639A7CA24D39909E713B47F7,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		0E8A3AD980EC179856012B7E = { isa = PBXNativeTarget; buildConfigurationList = DBC1F132A3B6D94B1DF33607; buildPhases = (BCE16DD0260827ECF338C787,7561BFB015D8F536760CB671,0189424A5A60FED329FA868E,); buildRules = (); dependencies = (); name = QuimentApp; productName = QuimentApp; productReference = 38A007151ABE87CC01A5B6E9; productType = "com.apple.product-type.application"; };
+		98F54143AB4E86B28C3AFEE0 = { isa = PBXProject; attributes = { LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; TargetAttributes = { 0E8A3AD980EC179856012B7E = {CreatedOnToolsVersion = 15.0;}; D24B997AF00C71C20D86BE4D = {CreatedOnToolsVersion = 15.0; TestTargetID = 0E8A3AD980EC179856012B7E;}; }; }; buildConfigurationList = B71CECF99D32F8E811761269; compatibilityVersion = "Xcode 14.0"; developmentRegion = fr; hasScannedForEncodings = 0; knownRegions = (fr,en,Base); mainGroup = B28B7AF69320201D1CF206EB; productRefGroup = FBDC4F23F93125BBEEAE800C; projectDirPath = ""; projectRoot = ""; targets = (0E8A3AD980EC179856012B7E,D24B997AF00C71C20D86BE4D,); };
+		4DDE1B02B46FB05CF1955EC0 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuimentAppUITests.swift; sourceTree = "<group>"; };
+		8F69D2603037B23E80BB9FA3 = { isa = PBXBuildFile; fileRef = 4DDE1B02B46FB05CF1955EC0; };
+		C6BE165566F099AC1055F551 = { isa = PBXGroup; children = (4DDE1B02B46FB05CF1955EC0,); path = QuimentAppUITests; sourceTree = "<group>"; };
+		9D3AD977850B7EAC0E4F6585 = { isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = QuimentAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		95FC400A54C228DD62344224 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (8F69D2603037B23E80BB9FA3,); runOnlyForDeploymentPostprocessing = 0; };
+		EE62543A0A96922AC3510691 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		982E1154C06168BB1270FBE6 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		59CE1A55E3C0DC7EDB1A684D = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = com.yaro.quiment.prototype.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; TEST_TARGET_NAME = QuimentApp; }; name = Debug; };
+		003254340176A76C2BC8F6D4 = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = com.yaro.quiment.prototype.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; TEST_TARGET_NAME = QuimentApp; }; name = Release; };
+		AA87153CE8A1AC8326D1F803 = { isa = XCConfigurationList; buildConfigurations = (59CE1A55E3C0DC7EDB1A684D,003254340176A76C2BC8F6D4,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		5538D6C94541880BC3B9A168 = { isa = PBXContainerItemProxy; containerPortal = 98F54143AB4E86B28C3AFEE0; proxyType = 1; remoteGlobalIDString = 0E8A3AD980EC179856012B7E; remoteInfo = QuimentApp; };
+		24A9817702DACA7B798D84ED = { isa = PBXTargetDependency; target = 0E8A3AD980EC179856012B7E; targetProxy = 5538D6C94541880BC3B9A168; };
+		D24B997AF00C71C20D86BE4D = { isa = PBXNativeTarget; buildConfigurationList = AA87153CE8A1AC8326D1F803; buildPhases = (95FC400A54C228DD62344224,EE62543A0A96922AC3510691,982E1154C06168BB1270FBE6,); buildRules = (); dependencies = (24A9817702DACA7B798D84ED,); name = QuimentAppUITests; productName = QuimentAppUITests; productReference = 9D3AD977850B7EAC0E4F6585; productType = "com.apple.product-type.bundle.ui-testing"; };
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0;
+}
