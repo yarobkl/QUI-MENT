@@ -1,0 +1,29 @@
+name: Native iPhone demo
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-demo:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and extract source
+        run: |
+          echo '47e84040bffa14a2343d166fa46b22ec0e9fd7172925c8c9df2201f1f6d171bb  quiment-source.zip' | shasum -a 256 -c
+          mkdir -p app
+          unzip -q quiment-source.zip -d app
+      - name: Test Swift core
+        working-directory: app
+        run: swift test
+      - name: Build and record real simulator
+        working-directory: app
+        run: bash ci/native-simulator.sh
+      - name: Preserve native evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: native-iphone-proof
+          path: app/proof/
+          retention-days: 3
