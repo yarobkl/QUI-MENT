@@ -9,11 +9,11 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Verify and extract source
+      - name: Verify and extract source 0.1.2
         run: |
-          echo '47e84040bffa14a2343d166fa46b22ec0e9fd7172925c8c9df2201f1f6d171bb  quiment-source.zip' | shasum -a 256 -c
+          echo '5bcca9416078b98d9a5281a672eb1e5a16ac88549685c7beef8874ff2b47a13e  quiment-source-0.1.2.zip' | shasum -a 256 -c
           mkdir -p app
-          unzip -q quiment-source.zip -d app
+          unzip -q quiment-source-0.1.2.zip -d app
       - name: Test Swift core
         working-directory: app
         run: swift test
